@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "orchard:passion_fruit"
+    },
+    {
+      "item": "orchard:passion_fruit"
+    },
+    {
+      "item": "orchard:passion_fruit"
+    },
+    {
+      "item": "orchard:passion_fruit"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "orchard:passion_fruit_sapling"
+  }
+}

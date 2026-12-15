@@ -35,23 +35,23 @@ public class OrchardTags {
                     OrchardBlocks.CHERRY_BUD.get(),
                     OrchardBlocks.LEMON_BUD.get(),
                     OrchardBlocks.LYCHEE_BUD.get(),
-//                    OrchardBlocks.PASSIONFRUIT_BUD.get(),
+                    OrchardBlocks.PASSION_FRUIT_BUD.get(),
                     OrchardBlocks.CHERRY_SAPLING.get(),
                     OrchardBlocks.LEMON_SAPLING.get(),
-                    OrchardBlocks.LYCHEE_SAPLING.get()
-//                    OrchardBlocks.PASSIONFRUIT_SAPLING.get()
+                    OrchardBlocks.LYCHEE_SAPLING.get(),
+                    OrchardBlocks.PASSION_FRUIT_SAPLING.get()
             );
             tag(SUMMER_CROPS).add(
                     OrchardBlocks.LEMON_BUD.get(),
                     OrchardBlocks.ORANGE_BUD.get(),
                     OrchardBlocks.PEACH_BUD.get(),
                     OrchardBlocks.MANGO_BUD.get(),
-//                    OrchardBlocks.BANANA_BUD.get(),
+                    OrchardBlocks.BANANA_BUD.get(),
                     OrchardBlocks.LEMON_SAPLING.get(),
                     OrchardBlocks.ORANGE_SAPLING.get(),
                     OrchardBlocks.PEACH_SAPLING.get(),
-                    OrchardBlocks.MANGO_SAPLING.get()
-//                    OrchardBlocks.BANANA_SAPLING.get(),
+                    OrchardBlocks.MANGO_SAPLING.get(),
+                    OrchardBlocks.BANANA_SAPLING.get()
             );
             tag(AUTUMN_CROPS).add(
                     OrchardBlocks.RED_APPLE_BUD.get(),
@@ -67,9 +67,9 @@ public class OrchardTags {
             );
             tag(WINTER_CROPS).add(
                     OrchardBlocks.CINNAMON_BUD.get(),
-//                    OrchardBlocks.DRAGONFRUIT_BUD.get(),
-                    OrchardBlocks.CINNAMON_SAPLING.get()
-//                    OrchardBlocks.DRAGONFRUIT_SAPLING.get()
+                    OrchardBlocks.DRAGON_FRUIT_BUD.get(),
+                    OrchardBlocks.CINNAMON_SAPLING.get(),
+                    OrchardBlocks.DRAGON_FRUIT_SAPLING.get()
             );
             tag(YEAR_ROUND_CROPS).add(
                     OrchardBlocks.STARFRUIT_BUD.get(),

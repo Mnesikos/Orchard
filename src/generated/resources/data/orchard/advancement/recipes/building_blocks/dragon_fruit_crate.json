@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dragon_fruit": {
+      "conditions": {
+        "items": [
+          {
+            "items": "orchard:dragon_fruit"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "orchard:dragon_fruit_crate"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dragon_fruit"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "orchard:dragon_fruit_crate"
+    ]
+  }
+}

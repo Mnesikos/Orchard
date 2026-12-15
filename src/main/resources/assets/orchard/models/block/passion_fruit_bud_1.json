@@ -1,0 +1,88 @@
+{
+	"parent": "minecraft:block/block",
+	"ambientocclusion": false,
+	"render_type": "cutout",
+	"textures": {
+		"bud": "orchard:block/fruit_budlings",
+		"fruit": "orchard:block/passion_fruit_bud",
+		"particle": "#fruit"
+	},
+	"elements": [
+		{
+			"from": [0, 10, 8],
+			"to": [16, 16, 8],
+			"rotation": {"angle": -45, "axis": "y", "origin": [8, 10, 8]},
+			"faces": {
+				"north": {"uv": [16, 10, 0, 16], "texture": "#fruit"},
+				"east": {"uv": [0, 0, 0, 6], "texture": "#fruit"},
+				"south": {"uv": [0, 10, 16, 16], "texture": "#fruit"},
+				"west": {"uv": [2, 0, 2, 6], "texture": "#fruit"},
+				"up": {"uv": [0, 2, 10, 2], "texture": "#fruit"},
+				"down": {"uv": [0, 0, 10, 0], "texture": "#fruit"}
+			}
+		},
+		{
+			"from": [0, 10, 8],
+			"to": [16, 16, 8],
+			"rotation": {"angle": 45, "axis": "y", "origin": [8, 10, 8]},
+			"faces": {
+				"north": {"uv": [16, 10, 0, 16], "texture": "#fruit"},
+				"east": {"uv": [0, 0, 0, 6], "texture": "#fruit"},
+				"south": {"uv": [0, 10, 16, 16], "texture": "#fruit"},
+				"west": {"uv": [2, 0, 2, 6], "texture": "#fruit"},
+				"up": {"uv": [0, 2, 10, 2], "texture": "#fruit"},
+				"down": {"uv": [0, 0, 10, 0], "texture": "#fruit"}
+			}
+		},
+		{
+			"from": [7.5, 9, 6.75],
+			"to": [9.5, 11, 8.75],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.5, 9, 6.75]},
+			"faces": {
+				"north": {"uv": [0, 0, 2, 2], "texture": "#fruit"},
+				"east": {"uv": [0, 0, 2, 2], "texture": "#fruit"},
+				"south": {"uv": [0, 0, 2, 2], "texture": "#fruit"},
+				"west": {"uv": [0, 0, 2, 2], "texture": "#fruit"},
+				"up": {"uv": [0, 0, 2, 2], "texture": "#fruit"},
+				"down": {"uv": [0, 0, 2, 2], "texture": "#fruit"}
+			}
+		},
+		{
+			"from": [3, 13, 2.75],
+			"to": [5, 15, 4.75],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3, 13, 2.75]},
+			"faces": {
+				"north": {"uv": [0, 0, 2, 2], "texture": "#fruit"},
+				"east": {"uv": [0, 0, 2, 2], "texture": "#fruit"},
+				"south": {"uv": [0, 0, 2, 2], "texture": "#fruit"},
+				"west": {"uv": [0, 0, 2, 2], "texture": "#fruit"},
+				"up": {"uv": [0, 0, 2, 2], "texture": "#fruit"},
+				"down": {"uv": [0, 0, 2, 2], "texture": "#fruit"}
+			}
+		},
+		{
+			"from": [10.75, 12, 11.25],
+			"to": [12.75, 14, 13.25],
+			"rotation": {"angle": 0, "axis": "y", "origin": [10.75, 12, 11.25]},
+			"faces": {
+				"north": {"uv": [0, 0, 2, 2], "texture": "#fruit"},
+				"east": {"uv": [0, 0, 2, 2], "texture": "#fruit"},
+				"south": {"uv": [0, 0, 2, 2], "texture": "#fruit"},
+				"west": {"uv": [0, 0, 2, 2], "texture": "#fruit"},
+				"up": {"uv": [0, 0, 2, 2], "texture": "#fruit"},
+				"down": {"uv": [0, 0, 2, 2], "texture": "#fruit"}
+			}
+		}
+	],
+	"groups": [
+		0,
+		1,
+		{
+			"name": "group",
+			"origin": [7.5, 9, 6.75],
+			"scope": 0,
+			"color": 0,
+			"children": [2, 3, 4]
+		}
+	]
+}

@@ -16,6 +16,10 @@ public class OrchardLang extends LanguageProvider {
     protected void addTranslations() {
         add("itemGroup.orchard", "Orchard");
 
+        add(OrchardItems.BANANA.get(), "Banana");
+        add(OrchardBlocks.BANANA_SAPLING.get(), "Banana Sapling");
+        add(OrchardBlocks.BANANA_BUD.get(), "Banana Bud");
+        add(OrchardBlocks.BANANA_CRATE.get(), "Banana Crate");
         add(OrchardItems.CHERRY.get(), "Cherry");
         add(OrchardBlocks.CHERRY_SAPLING.get(), "Cherry Sapling");
         add(OrchardBlocks.CHERRY_BUD.get(), "Cherry Bud");
@@ -24,6 +28,10 @@ public class OrchardLang extends LanguageProvider {
         add(OrchardBlocks.CINNAMON_SAPLING.get(), "Cinnamon Sapling");
         add(OrchardBlocks.CINNAMON_BUD.get(), "Cinnamon Bud");
         add(OrchardBlocks.CINNAMON_CRATE.get(), "Cinnamon Crate");
+        add(OrchardItems.DRAGON_FRUIT.get(), "Dragon Fruit");
+        add(OrchardBlocks.DRAGON_FRUIT_SAPLING.get(), "Dragon Fruit Sapling");
+        add(OrchardBlocks.DRAGON_FRUIT_BUD.get(), "Dragon Fruit Bud");
+        add(OrchardBlocks.DRAGON_FRUIT_CRATE.get(), "Dragon Fruit Crate");
         add(OrchardItems.HAZELNUT.get(), "Hazelnut");
         add(OrchardBlocks.HAZELNUT_SAPLING.get(), "Hazelnut Sapling");
         add(OrchardBlocks.HAZELNUT_BUD.get(), "Hazelnut Bud");
@@ -44,6 +52,10 @@ public class OrchardLang extends LanguageProvider {
         add(OrchardBlocks.ORANGE_SAPLING.get(), "Orange Sapling");
         add(OrchardBlocks.ORANGE_BUD.get(), "Orange Bud");
         add(OrchardBlocks.ORANGE_CRATE.get(), "Orange Crate");
+        add(OrchardItems.PASSION_FRUIT.get(), "Passion Fruit");
+        add(OrchardBlocks.PASSION_FRUIT_SAPLING.get(), "Passion Fruit Sapling");
+        add(OrchardBlocks.PASSION_FRUIT_BUD.get(), "Passion Fruit Bud");
+        add(OrchardBlocks.PASSION_FRUIT_CRATE.get(), "Passion Fruit Crate");
         add(OrchardItems.PAWPAW.get(), "Pawpaw");
         add(OrchardBlocks.PAWPAW_SAPLING.get(), "Pawpaw Sapling");
         add(OrchardBlocks.PAWPAW_BUD.get(), "Pawpaw Bud");

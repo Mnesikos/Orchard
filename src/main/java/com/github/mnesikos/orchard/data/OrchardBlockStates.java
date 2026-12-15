@@ -23,36 +23,47 @@ public class OrchardBlockStates extends BlockStateProvider {
 
     @Override
     protected void registerStatesAndModels() {
+        fruitBlock(OrchardBlocks.BANANA_BUD.get());
         fruitBlock(OrchardBlocks.CHERRY_BUD.get());
+        fruitBlock(OrchardBlocks.DRAGON_FRUIT_BUD.get());
         fruitBlock(OrchardBlocks.HAZELNUT_BUD.get());
         fruitBlock(OrchardBlocks.LEMON_BUD.get());
+        fruitBlock(OrchardBlocks.LYCHEE_BUD.get());
         fruitBlock(OrchardBlocks.MANGO_BUD.get());
         fruitBlock(OrchardBlocks.ORANGE_BUD.get());
+        fruitBlock(OrchardBlocks.PASSION_FRUIT_BUD.get());
         fruitBlock(OrchardBlocks.PAWPAW_BUD.get());
         fruitBlock(OrchardBlocks.PEACH_BUD.get());
         fruitBlock(OrchardBlocks.PLUM_BUD.get());
         fruitBlock(OrchardBlocks.RED_APPLE_BUD.get());
+        fruitBlock(OrchardBlocks.STARFRUIT_BUD.get());
 
+        saplingBlock(OrchardBlocks.BANANA_SAPLING.get());
         saplingBlock(OrchardBlocks.CHERRY_SAPLING.get());
         saplingBlock(OrchardBlocks.CINNAMON_SAPLING.get());
+        saplingBlock(OrchardBlocks.DRAGON_FRUIT_SAPLING.get());
         saplingBlock(OrchardBlocks.HAZELNUT_SAPLING.get());
         saplingBlock(OrchardBlocks.LEMON_SAPLING.get());
         saplingBlock(OrchardBlocks.LYCHEE_SAPLING.get());
         saplingBlock(OrchardBlocks.MANGO_SAPLING.get());
         saplingBlock(OrchardBlocks.ORANGE_SAPLING.get());
+        saplingBlock(OrchardBlocks.PASSION_FRUIT_SAPLING.get());
         saplingBlock(OrchardBlocks.PAWPAW_SAPLING.get());
         saplingBlock(OrchardBlocks.PEACH_SAPLING.get());
         saplingBlock(OrchardBlocks.PLUM_SAPLING.get());
         saplingBlock(OrchardBlocks.RED_APPLE_SAPLING.get());
         saplingBlock(OrchardBlocks.STARFRUIT_SAPLING.get());
 
+        crateBlock(OrchardBlocks.BANANA_CRATE.get());
         crateBlock(OrchardBlocks.CHERRY_CRATE.get());
         crateBlock(OrchardBlocks.CINNAMON_CRATE.get());
+        crateBlock(OrchardBlocks.DRAGON_FRUIT_CRATE.get());
         crateBlock(OrchardBlocks.HAZELNUT_CRATE.get());
         crateBlock(OrchardBlocks.LEMON_CRATE.get());
         crateBlock(OrchardBlocks.LYCHEE_CRATE.get());
         crateBlock(OrchardBlocks.MANGO_CRATE.get());
         crateBlock(OrchardBlocks.ORANGE_CRATE.get());
+        crateBlock(OrchardBlocks.PASSION_FRUIT_CRATE.get());
         crateBlock(OrchardBlocks.PAWPAW_CRATE.get());
         crateBlock(OrchardBlocks.PEACH_CRATE.get());
         crateBlock(OrchardBlocks.PLUM_CRATE.get());

@@ -21,26 +21,32 @@ public class OrchardRecipes extends RecipeProvider {
 
     @Override
     protected void buildRecipes(RecipeOutput consumer) {
+        crateRecipes(consumer, OrchardItems.BANANA.get(), OrchardBlocks.BANANA_CRATE.get());
         crateRecipes(consumer, OrchardItems.CHERRY.get(), OrchardBlocks.CHERRY_CRATE.get());
         crateRecipes(consumer, OrchardItems.CINNAMON.get(), OrchardBlocks.CINNAMON_CRATE.get());
+        crateRecipes(consumer, OrchardItems.DRAGON_FRUIT.get(), OrchardBlocks.DRAGON_FRUIT_CRATE.get());
         crateRecipes(consumer, OrchardItems.HAZELNUT.get(), OrchardBlocks.HAZELNUT_CRATE.get());
         crateRecipes(consumer, OrchardItems.LEMON.get(), OrchardBlocks.LEMON_CRATE.get());
         crateRecipes(consumer, OrchardItems.LYCHEE.get(), OrchardBlocks.LYCHEE_CRATE.get());
         crateRecipes(consumer, OrchardItems.MANGO.get(), OrchardBlocks.MANGO_CRATE.get());
         crateRecipes(consumer, OrchardItems.ORANGE.get(), OrchardBlocks.ORANGE_CRATE.get());
+        crateRecipes(consumer, OrchardItems.PASSION_FRUIT.get(), OrchardBlocks.PASSION_FRUIT_CRATE.get());
         crateRecipes(consumer, OrchardItems.PAWPAW.get(), OrchardBlocks.PAWPAW_CRATE.get());
         crateRecipes(consumer, OrchardItems.PEACH.get(), OrchardBlocks.PEACH_CRATE.get());
         crateRecipes(consumer, OrchardItems.PLUM.get(), OrchardBlocks.PLUM_CRATE.get());
         crateRecipes(consumer, Items.APPLE, OrchardBlocks.RED_APPLE_CRATE.get());
         crateRecipes(consumer, OrchardItems.STARFRUIT.get(), OrchardBlocks.STARFRUIT_CRATE.get());
 
+        saplingsFromFruit(consumer, OrchardBlocks.BANANA_SAPLING.get(), OrchardItems.BANANA.get());
         saplingsFromFruit(consumer, OrchardBlocks.CHERRY_SAPLING.get(), OrchardItems.CHERRY.get());
         saplingsFromFruit(consumer, OrchardBlocks.CINNAMON_SAPLING.get(), OrchardItems.CINNAMON.get());
+        saplingsFromFruit(consumer, OrchardBlocks.DRAGON_FRUIT_SAPLING.get(), OrchardItems.DRAGON_FRUIT.get());
         saplingsFromFruit(consumer, OrchardBlocks.HAZELNUT_SAPLING.get(), OrchardItems.HAZELNUT.get());
         saplingsFromFruit(consumer, OrchardBlocks.LEMON_SAPLING.get(), OrchardItems.LEMON.get());
         saplingsFromFruit(consumer, OrchardBlocks.LYCHEE_SAPLING.get(), OrchardItems.LYCHEE.get());
         saplingsFromFruit(consumer, OrchardBlocks.MANGO_SAPLING.get(), OrchardItems.MANGO.get());
         saplingsFromFruit(consumer, OrchardBlocks.ORANGE_SAPLING.get(), OrchardItems.ORANGE.get());
+        saplingsFromFruit(consumer, OrchardBlocks.PASSION_FRUIT_SAPLING.get(), OrchardItems.PASSION_FRUIT.get());
         saplingsFromFruit(consumer, OrchardBlocks.PAWPAW_SAPLING.get(), OrchardItems.PAWPAW.get());
         saplingsFromFruit(consumer, OrchardBlocks.PEACH_SAPLING.get(), OrchardItems.PEACH.get());
         saplingsFromFruit(consumer, OrchardBlocks.PLUM_SAPLING.get(), OrchardItems.PLUM.get());

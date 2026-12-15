@@ -1,6 +1,8 @@
 {
   "values": [
     "orchard:cinnamon_bud",
-    "orchard:cinnamon_sapling"
+    "orchard:dragon_fruit_bud",
+    "orchard:cinnamon_sapling",
+    "orchard:dragon_fruit_sapling"
   ]
 }

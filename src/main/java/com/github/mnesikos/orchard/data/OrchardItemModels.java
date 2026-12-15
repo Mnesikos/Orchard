@@ -13,13 +13,16 @@ public class OrchardItemModels extends ItemModelProvider {
 
     @Override
     protected void registerModels() {
+        basicItem(OrchardItems.BANANA.get());
         basicItem(OrchardItems.CHERRY.get());
         basicItem(OrchardItems.CINNAMON.get());
+        basicItem(OrchardItems.DRAGON_FRUIT.get());
         basicItem(OrchardItems.HAZELNUT.get());
         basicItem(OrchardItems.LEMON.get());
         basicItem(OrchardItems.LYCHEE.get());
         basicItem(OrchardItems.MANGO.get());
         basicItem(OrchardItems.ORANGE.get());
+        basicItem(OrchardItems.PASSION_FRUIT.get());
         basicItem(OrchardItems.PAWPAW.get());
         basicItem(OrchardItems.PEACH.get());
         basicItem(OrchardItems.PLUM.get());

@@ -3,8 +3,10 @@
     "orchard:cherry_bud",
     "orchard:lemon_bud",
     "orchard:lychee_bud",
+    "orchard:passion_fruit_bud",
     "orchard:cherry_sapling",
     "orchard:lemon_sapling",
-    "orchard:lychee_sapling"
+    "orchard:lychee_sapling",
+    "orchard:passion_fruit_sapling"
   ]
 }

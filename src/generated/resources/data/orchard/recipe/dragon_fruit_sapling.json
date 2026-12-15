@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "orchard:dragon_fruit"
+    },
+    {
+      "item": "orchard:dragon_fruit"
+    },
+    {
+      "item": "orchard:dragon_fruit"
+    },
+    {
+      "item": "orchard:dragon_fruit"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "orchard:dragon_fruit_sapling"
+  }
+}

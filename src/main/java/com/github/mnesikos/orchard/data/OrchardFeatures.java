@@ -29,13 +29,16 @@ import java.util.List;
 import java.util.OptionalInt;
 
 public class OrchardFeatures {
+    public static final ResourceKey<ConfiguredFeature<?, ?>> BANANA = createKey("banana");
     public static final ResourceKey<ConfiguredFeature<?, ?>> CHERRY = createKey("cherry");
     public static final ResourceKey<ConfiguredFeature<?, ?>> CINNAMON = createKey("cinnamon");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> DRAGON_FRUIT = createKey("dragon_fruit");
     public static final ResourceKey<ConfiguredFeature<?, ?>> HAZELNUT = createKey("hazelnut");
     public static final ResourceKey<ConfiguredFeature<?, ?>> LEMON = createKey("lemon");
     public static final ResourceKey<ConfiguredFeature<?, ?>> LYCHEE = createKey("lychee");
     public static final ResourceKey<ConfiguredFeature<?, ?>> MANGO = createKey("mango");
     public static final ResourceKey<ConfiguredFeature<?, ?>> ORANGE = createKey("orange");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> PASSION_FRUIT = createKey("passion_fruit");
     public static final ResourceKey<ConfiguredFeature<?, ?>> PAWPAW = createKey("pawpaw");
     public static final ResourceKey<ConfiguredFeature<?, ?>> PEACH = createKey("peach");
     public static final ResourceKey<ConfiguredFeature<?, ?>> PLUM = createKey("plum");
@@ -168,18 +171,21 @@ public class OrchardFeatures {
     }
 
     public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> context) {
-        register(context, RED_APPLE, Feature.TREE, createRedApple().build());
+//        register(context, BANANA, Feature.TREE, createBanana().build());
         register(context, CHERRY, Feature.TREE, createCherry().build());
+        register(context, CINNAMON, Feature.TREE, createCinnamon().build());
+//        register(context, DRAGON_FRUIT, Feature.TREE, createDragonFruit().build());
+        register(context, HAZELNUT, Feature.TREE, createHazelnut().build());
         register(context, LEMON, Feature.TREE, createLemon().build());
+        register(context, LYCHEE, Feature.TREE, createLychee().build());
+        register(context, MANGO, Feature.TREE, createMango().build());
         register(context, ORANGE, Feature.TREE, createOrange().build());
+//        register(context, PASSION_FRUIT, Feature.TREE, createPassionFruit().build());
+        register(context, PAWPAW, Feature.TREE, createPawpaw().build());
         register(context, PEACH, Feature.TREE, createPeach().build());
         register(context, PLUM, Feature.TREE, createPlum().build());
-        register(context, HAZELNUT, Feature.TREE, createHazelnut().build());
-        register(context, PAWPAW, Feature.TREE, createPawpaw().build());
-        register(context, CINNAMON, Feature.TREE, createCinnamon().build());
-        register(context, MANGO, Feature.TREE, createMango().build());
+        register(context, RED_APPLE, Feature.TREE, createRedApple().build());
         register(context, STARFRUIT, Feature.TREE, createStarfruit().build());
-        register(context, LYCHEE, Feature.TREE, createLychee().build());
     }
 
     public static ResourceKey<ConfiguredFeature<?, ?>> createKey(String name) {
