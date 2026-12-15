@@ -17,15 +17,15 @@ import org.jetbrains.annotations.Nullable;
 
 import java.util.concurrent.CompletableFuture;
 
-public class FruitsTags {
-    public static class FruitsBlockTags extends BlockTagsProvider {
+public class OrchardTags {
+    public static class OrchardBlockTags extends BlockTagsProvider {
         public static final TagKey<Block> SPRING_CROPS = BlockTags.create(ResourceLocation.parse("sereneseasons:spring_crops"));
         public static final TagKey<Block> SUMMER_CROPS = BlockTags.create(ResourceLocation.parse("sereneseasons:summer_crops"));
         public static final TagKey<Block> AUTUMN_CROPS = BlockTags.create(ResourceLocation.parse("sereneseasons:autumn_crops"));
         public static final TagKey<Block> WINTER_CROPS = BlockTags.create(ResourceLocation.parse("sereneseasons:winter_crops"));
         public static final TagKey<Block> YEAR_ROUND_CROPS = BlockTags.create(ResourceLocation.parse("sereneseasons:year_round_crops"));
 
-        public FruitsBlockTags(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider, @Nullable ExistingFileHelper existingFileHelper) {
+        public OrchardBlockTags(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider, @Nullable ExistingFileHelper existingFileHelper) {
             super(output, lookupProvider, Orchard.MOD_ID, existingFileHelper);
         }
 
@@ -79,24 +79,24 @@ public class FruitsTags {
     }
 
 
-    public static class FruitsItemTags extends ItemTagsProvider {
+    public static class OrchardItemTags extends ItemTagsProvider {
         public static final TagKey<Item> SPRING_CROPS = ItemTags.create(ResourceLocation.parse("sereneseasons:spring_crops"));
         public static final TagKey<Item> SUMMER_CROPS = ItemTags.create(ResourceLocation.parse("sereneseasons:summer_crops"));
         public static final TagKey<Item> AUTUMN_CROPS = ItemTags.create(ResourceLocation.parse("sereneseasons:autumn_crops"));
         public static final TagKey<Item> WINTER_CROPS = ItemTags.create(ResourceLocation.parse("sereneseasons:winter_crops"));
         public static final TagKey<Item> YEAR_ROUND_CROPS = ItemTags.create(ResourceLocation.parse("sereneseasons:year_round_crops"));
 
-        public FruitsItemTags(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider, BlockTagsProvider blockTags, @Nullable ExistingFileHelper existingFileHelper) {
+        public OrchardItemTags(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider, BlockTagsProvider blockTags, @Nullable ExistingFileHelper existingFileHelper) {
             super(output, lookupProvider, blockTags.contentsGetter(), Orchard.MOD_ID, existingFileHelper);
         }
 
         @Override
         protected void addTags(HolderLookup.Provider provider) {
-            copy(FruitsBlockTags.SPRING_CROPS, SPRING_CROPS);
-            copy(FruitsBlockTags.SUMMER_CROPS, SUMMER_CROPS);
-            copy(FruitsBlockTags.AUTUMN_CROPS, AUTUMN_CROPS);
-            copy(FruitsBlockTags.WINTER_CROPS, WINTER_CROPS);
-            copy(FruitsBlockTags.YEAR_ROUND_CROPS, YEAR_ROUND_CROPS);
+            copy(OrchardBlockTags.SPRING_CROPS, SPRING_CROPS);
+            copy(OrchardBlockTags.SUMMER_CROPS, SUMMER_CROPS);
+            copy(OrchardBlockTags.AUTUMN_CROPS, AUTUMN_CROPS);
+            copy(OrchardBlockTags.WINTER_CROPS, WINTER_CROPS);
+            copy(OrchardBlockTags.YEAR_ROUND_CROPS, YEAR_ROUND_CROPS);
         }
     }
 }
