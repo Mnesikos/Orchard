@@ -26,7 +26,8 @@ public class OrchardLang extends LanguageProvider {
         add(OrchardBlocks.CHERRY_CRATE.get(), "Cherry Crate");
         add(OrchardItems.CINNAMON.get(), "Cinnamon");
         add(OrchardBlocks.CINNAMON_SAPLING.get(), "Cinnamon Sapling");
-        add(OrchardBlocks.CINNAMON_BUD.get(), "Cinnamon Bud");
+        add(OrchardBlocks.CINNAMON_LOG.get(), "Cinnamon Log");
+        add(OrchardBlocks.STRIPPED_CINNAMON_LOG.get(), "Stripped Cinnamon Log");
         add(OrchardBlocks.CINNAMON_CRATE.get(), "Cinnamon Crate");
         add(OrchardItems.DRAGON_FRUIT.get(), "Dragon Fruit");
         add(OrchardBlocks.DRAGON_FRUIT_SAPLING.get(), "Dragon Fruit Sapling");

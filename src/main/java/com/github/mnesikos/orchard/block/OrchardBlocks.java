@@ -7,6 +7,7 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.SaplingBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -39,7 +40,8 @@ public class OrchardBlocks {
 
     public static final DeferredBlock<FruitBlock> BANANA_BUD = registerFruitNode("banana_bud", OrchardItems.BANANA);
     public static final DeferredBlock<FruitBlock> CHERRY_BUD = registerFruitNode("cherry_bud", OrchardItems.CHERRY);
-    public static final DeferredBlock<FruitBlock> CINNAMON_BUD = registerFruitNode("cinnamon_bud", OrchardItems.CINNAMON);
+    public static final DeferredBlock<RotatedPillarBlock> CINNAMON_LOG = registerWithItem("cinnamon_log", () -> new CinnamonBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).instrument(NoteBlockInstrument.BASS).strength(2.0F).sound(SoundType.WOOD).ignitedByLava()));
+    public static final DeferredBlock<RotatedPillarBlock> STRIPPED_CINNAMON_LOG = registerWithItem("stripped_cinnamon_log", () -> new StrippedCinnamonBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).randomTicks().instrument(NoteBlockInstrument.BASS).strength(2.0F).sound(SoundType.WOOD).ignitedByLava()));
     public static final DeferredBlock<FruitBlock> DRAGON_FRUIT_BUD = registerFruitNode("dragon_fruit_bud", OrchardItems.DRAGON_FRUIT);
     public static final DeferredBlock<FruitBlock> HAZELNUT_BUD = registerFruitNode("hazelnut_bud", OrchardItems.HAZELNUT);
     public static final DeferredBlock<FruitBlock> LEMON_BUD = registerFruitNode("lemon_bud", OrchardItems.LEMON);

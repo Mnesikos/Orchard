@@ -7,6 +7,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.neoforge.client.model.generators.BlockStateProvider;
 import net.neoforged.neoforge.client.model.generators.ConfiguredModel;
@@ -25,6 +26,7 @@ public class OrchardBlockStates extends BlockStateProvider {
     protected void registerStatesAndModels() {
         fruitBlock(OrchardBlocks.BANANA_BUD.get());
         fruitBlock(OrchardBlocks.CHERRY_BUD.get());
+        cinnamonBlock(OrchardBlocks.CINNAMON_LOG.get(), OrchardBlocks.STRIPPED_CINNAMON_LOG.get());
         dragonFruitBlock(OrchardBlocks.DRAGON_FRUIT_BUD.get());
         fruitBlock(OrchardBlocks.HAZELNUT_BUD.get());
         fruitBlock(OrchardBlocks.LEMON_BUD.get());
@@ -85,6 +87,13 @@ public class OrchardBlockStates extends BlockStateProvider {
                         .nextModel().modelFile(modelFunc.apply(state)).rotationY(270)
                         .build()
                 );
+    }
+
+    public void cinnamonBlock(RotatedPillarBlock log, RotatedPillarBlock strippedLog) {
+        logBlock(log);
+        simpleBlockItem(log, models().getExistingFile(BuiltInRegistries.BLOCK.getKey(log)));
+        logBlock(strippedLog);
+        simpleBlockItem(strippedLog, models().getExistingFile(BuiltInRegistries.BLOCK.getKey(strippedLog)));
     }
 
     public void dragonFruitBlock(FruitBlock block) {

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "orchard:block/cinnamon_log_top",
+    "side": "orchard:block/cinnamon_log"
+  }
+}

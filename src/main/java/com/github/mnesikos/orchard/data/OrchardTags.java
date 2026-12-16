@@ -58,7 +58,7 @@ public class OrchardTags {
                     OrchardBlocks.PLUM_BUD.get(),
                     OrchardBlocks.HAZELNUT_BUD.get(),
                     OrchardBlocks.PAWPAW_BUD.get(),
-                    OrchardBlocks.CINNAMON_BUD.get(),
+                    OrchardBlocks.STRIPPED_CINNAMON_LOG.get(),
                     OrchardBlocks.RED_APPLE_SAPLING.get(),
                     OrchardBlocks.PLUM_SAPLING.get(),
                     OrchardBlocks.HAZELNUT_SAPLING.get(),
@@ -66,7 +66,7 @@ public class OrchardTags {
                     OrchardBlocks.CINNAMON_SAPLING.get()
             );
             tag(WINTER_CROPS).add(
-                    OrchardBlocks.CINNAMON_BUD.get(),
+                    OrchardBlocks.STRIPPED_CINNAMON_LOG.get(),
                     OrchardBlocks.DRAGON_FRUIT_BUD.get(),
                     OrchardBlocks.CINNAMON_SAPLING.get(),
                     OrchardBlocks.DRAGON_FRUIT_SAPLING.get()
@@ -74,6 +74,27 @@ public class OrchardTags {
             tag(YEAR_ROUND_CROPS).add(
                     OrchardBlocks.STARFRUIT_BUD.get(),
                     OrchardBlocks.STARFRUIT_SAPLING.get()
+            );
+            tag(BlockTags.LOGS).add(
+                    OrchardBlocks.CINNAMON_LOG.get(),
+                    OrchardBlocks.STRIPPED_CINNAMON_LOG.get()
+            );
+            tag(BlockTags.MINEABLE_WITH_AXE).add(
+                    OrchardBlocks.BANANA_CRATE.get(),
+                    OrchardBlocks.CHERRY_CRATE.get(),
+                    OrchardBlocks.CINNAMON_CRATE.get(),
+                    OrchardBlocks.DRAGON_FRUIT_CRATE.get(),
+                    OrchardBlocks.HAZELNUT_CRATE.get(),
+                    OrchardBlocks.LEMON_CRATE.get(),
+                    OrchardBlocks.LYCHEE_CRATE.get(),
+                    OrchardBlocks.MANGO_CRATE.get(),
+                    OrchardBlocks.ORANGE_CRATE.get(),
+                    OrchardBlocks.PASSION_FRUIT_CRATE.get(),
+                    OrchardBlocks.PAWPAW_CRATE.get(),
+                    OrchardBlocks.PEACH_CRATE.get(),
+                    OrchardBlocks.PLUM_CRATE.get(),
+                    OrchardBlocks.RED_APPLE_CRATE.get(),
+                    OrchardBlocks.STARFRUIT_CRATE.get()
             );
         }
     }

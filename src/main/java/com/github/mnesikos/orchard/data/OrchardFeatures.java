@@ -60,14 +60,14 @@ public class OrchardFeatures {
         );
     }
 
-    //     Average custom log, compact round mangrove leaves (or custom bamboo type, a little bushier at the top) TODO
+    //     Average custom log, compact round mangrove leaves
     private static TreeConfiguration.TreeConfigurationBuilder createCinnamon() {
-        return createFruitTree(
-                Blocks.OAK_LOG, Blocks.MANGROVE_LEAVES, OrchardBlocks.CINNAMON_BUD.get(),
-                new StraightTrunkPlacer(4, 2, 0),
+        return new TreeConfiguration.TreeConfigurationBuilder(BlockStateProvider.simple(OrchardBlocks.CINNAMON_LOG.get()),
+                new StraightTrunkPlacer(5, 2, 0),
+                BlockStateProvider.simple(Blocks.MANGROVE_LEAVES),
                 new BlobFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), 3),
-                1, 0, 1, OptionalInt.empty()
-        );
+                new TwoLayersFeatureSize(1, 0, 1, OptionalInt.empty()))
+                .ignoreVines();
     }
 
     //     Short jungle log, small round oak leaves

@@ -75,5 +75,7 @@ public class Orchard {
                 .add(Registries.CONFIGURED_FEATURE, OrchardFeatures::bootstrap);
         DatapackBuiltinEntriesProvider datapackProvider = new DatapackBuiltinEntriesProvider(packOutput, event.getLookupProvider(), registrySetBuilder, Set.of(Orchard.MOD_ID));
         dataGenerator.addProvider(event.includeServer(), datapackProvider);
+
+        event.createProvider(OrchardDataMapProvider::new);
     }
 }
