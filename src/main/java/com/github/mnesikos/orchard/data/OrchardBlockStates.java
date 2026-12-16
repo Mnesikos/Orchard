@@ -25,7 +25,7 @@ public class OrchardBlockStates extends BlockStateProvider {
     protected void registerStatesAndModels() {
         fruitBlock(OrchardBlocks.BANANA_BUD.get());
         fruitBlock(OrchardBlocks.CHERRY_BUD.get());
-        fruitBlock(OrchardBlocks.DRAGON_FRUIT_BUD.get());
+        dragonFruitBlock(OrchardBlocks.DRAGON_FRUIT_BUD.get());
         fruitBlock(OrchardBlocks.HAZELNUT_BUD.get());
         fruitBlock(OrchardBlocks.LEMON_BUD.get());
         fruitBlock(OrchardBlocks.LYCHEE_BUD.get());
@@ -83,6 +83,22 @@ public class OrchardBlockStates extends BlockStateProvider {
                         .nextModel().modelFile(modelFunc.apply(state)).rotationY(90)
                         .nextModel().modelFile(modelFunc.apply(state)).rotationY(180)
                         .nextModel().modelFile(modelFunc.apply(state)).rotationY(270)
+                        .build()
+                );
+    }
+
+    public void dragonFruitBlock(FruitBlock block) {
+        String name = BuiltInRegistries.BLOCK.getKey(block).getPath();
+        itemModels().getBuilder(name).parent(models().getExistingFile(ResourceLocation.fromNamespaceAndPath(Orchard.MOD_ID, name + "_3")));
+        Function<BlockState, ModelFile> modelFunc = (state ->
+                models().getExistingFile(ResourceLocation.fromNamespaceAndPath(Orchard.MOD_ID, name + "_" + state.getValue(FruitBlock.AGE)))
+        );
+        getVariantBuilder(block)
+                .forAllStates(state -> ConfiguredModel.builder()
+                        .modelFile(modelFunc.apply(state)).rotationX(180)
+                        .nextModel().modelFile(modelFunc.apply(state)).rotationY(90).rotationX(180)
+                        .nextModel().modelFile(modelFunc.apply(state)).rotationY(180).rotationX(180)
+                        .nextModel().modelFile(modelFunc.apply(state)).rotationY(270).rotationX(180)
                         .build()
                 );
     }
