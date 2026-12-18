@@ -35,6 +35,7 @@ public class OrchardLootTables extends BlockLootSubProvider {
         dropFruit(OrchardBlocks.LYCHEE_BUD.get(), OrchardItems.LYCHEE.get());
         dropFruit(OrchardBlocks.MANGO_BUD.get(), OrchardItems.MANGO.get());
         dropFruit(OrchardBlocks.ORANGE_BUD.get(), OrchardItems.ORANGE.get());
+        dropSelf(OrchardBlocks.PASSION_FRUIT_STALK.get());
         dropFruit(OrchardBlocks.PASSION_FRUIT_BUD.get(), OrchardItems.PASSION_FRUIT.get());
         dropFruit(OrchardBlocks.PAWPAW_BUD.get(), OrchardItems.PAWPAW.get());
         dropFruit(OrchardBlocks.PEACH_BUD.get(), OrchardItems.PEACH.get());

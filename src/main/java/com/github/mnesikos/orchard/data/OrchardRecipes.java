@@ -52,6 +52,10 @@ public class OrchardRecipes extends RecipeProvider {
         saplingsFromFruit(consumer, OrchardBlocks.PLUM_SAPLING.get(), OrchardItems.PLUM.get());
         saplingsFromFruit(consumer, OrchardBlocks.RED_APPLE_SAPLING.get(), Items.APPLE);
         saplingsFromFruit(consumer, OrchardBlocks.STARFRUIT_SAPLING.get(), OrchardItems.STARFRUIT.get());
+
+        sticksFromBlock(consumer, OrchardBlocks.CINNAMON_LOG.get());
+        sticksFromBlock(consumer, OrchardBlocks.STRIPPED_CINNAMON_LOG.get());
+        sticksFromBlock(consumer, OrchardBlocks.PASSION_FRUIT_STALK.get());
     }
 
     protected static void crateRecipes(RecipeOutput consumer, ItemLike unpacked, ItemLike packed) {
@@ -60,6 +64,10 @@ public class OrchardRecipes extends RecipeProvider {
 
     protected static void saplingsFromFruit(RecipeOutput consumer, ItemLike sapling, ItemLike fruit) {
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, sapling).requires(fruit, 4).unlockedBy(getHasName(fruit), has(fruit)).save(consumer);
+    }
+
+    protected static void sticksFromBlock(RecipeOutput consumer, ItemLike block) {
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, Items.STICK, 4).requires(block).unlockedBy(getHasName(block), has(block)).save(consumer, Orchard.MOD_ID + ":" + getConversionRecipeName(Items.STICK, block));
     }
 
     protected static String getSimpleModdedRecipeName(ItemLike itemLike) {

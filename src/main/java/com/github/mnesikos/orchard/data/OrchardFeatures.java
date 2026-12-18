@@ -120,6 +120,16 @@ public class OrchardFeatures {
         );
     }
 
+    //    Short custom log, compact flat mangrove leaves
+    private static TreeConfiguration.TreeConfigurationBuilder createPassionFruit() {
+        return createFruitTree(
+                OrchardBlocks.PASSION_FRUIT_STALK.get(), Blocks.MANGROVE_LEAVES, OrchardBlocks.PASSION_FRUIT_BUD.get(),
+                new StraightTrunkPlacer(2, 1, 1),
+                new AcaciaFoliagePlacer(ConstantInt.of(2), ConstantInt.of(1)),
+                1, 0, 1, OptionalInt.empty()
+        );
+    }
+
     //    Short acacia log, pine shaped mangrove leaves
     private static TreeConfiguration.TreeConfigurationBuilder createPawpaw() {
         return createFruitTree(
@@ -180,7 +190,7 @@ public class OrchardFeatures {
         register(context, LYCHEE, Feature.TREE, createLychee().build());
         register(context, MANGO, Feature.TREE, createMango().build());
         register(context, ORANGE, Feature.TREE, createOrange().build());
-//        register(context, PASSION_FRUIT, Feature.TREE, createPassionFruit().build());
+        register(context, PASSION_FRUIT, Feature.TREE, createPassionFruit().build());
         register(context, PAWPAW, Feature.TREE, createPawpaw().build());
         register(context, PEACH, Feature.TREE, createPeach().build());
         register(context, PLUM, Feature.TREE, createPlum().build());

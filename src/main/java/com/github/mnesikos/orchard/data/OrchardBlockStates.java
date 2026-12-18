@@ -40,6 +40,8 @@ public class OrchardBlockStates extends BlockStateProvider {
         fruitBlock(OrchardBlocks.RED_APPLE_BUD.get());
         fruitBlock(OrchardBlocks.STARFRUIT_BUD.get());
 
+        simpleBlockWithItem(OrchardBlocks.PASSION_FRUIT_STALK.get(), existingModel(OrchardBlocks.PASSION_FRUIT_STALK.get()));
+
         saplingBlock(OrchardBlocks.BANANA_SAPLING.get());
         saplingBlock(OrchardBlocks.CHERRY_SAPLING.get());
         saplingBlock(OrchardBlocks.CINNAMON_SAPLING.get());
@@ -75,9 +77,9 @@ public class OrchardBlockStates extends BlockStateProvider {
 
     public void fruitBlock(FruitBlock block) {
         String name = BuiltInRegistries.BLOCK.getKey(block).getPath();
-        itemModels().getBuilder(name).parent(models().getExistingFile(ResourceLocation.fromNamespaceAndPath(Orchard.MOD_ID, name + "_3")));
+        itemModels().getBuilder(name).parent(existingModel(ResourceLocation.fromNamespaceAndPath(Orchard.MOD_ID, name + "_3")));
         Function<BlockState, ModelFile> modelFunc = (state ->
-                models().getExistingFile(ResourceLocation.fromNamespaceAndPath(Orchard.MOD_ID, name + "_" + state.getValue(FruitBlock.AGE)))
+                existingModel(ResourceLocation.fromNamespaceAndPath(Orchard.MOD_ID, name + "_" + state.getValue(FruitBlock.AGE)))
         );
         getVariantBuilder(block)
                 .forAllStates(state -> ConfiguredModel.builder()
@@ -91,9 +93,9 @@ public class OrchardBlockStates extends BlockStateProvider {
 
     public void cinnamonBlock(RotatedPillarBlock log, RotatedPillarBlock strippedLog) {
         logBlock(log);
-        simpleBlockItem(log, models().getExistingFile(BuiltInRegistries.BLOCK.getKey(log)));
+        simpleBlockItem(log, existingModel(log));
         logBlock(strippedLog);
-        simpleBlockItem(strippedLog, models().getExistingFile(BuiltInRegistries.BLOCK.getKey(strippedLog)));
+        simpleBlockItem(strippedLog, existingModel(strippedLog));
     }
 
     public void dragonFruitBlock(FruitBlock block) {
@@ -125,5 +127,13 @@ public class OrchardBlockStates extends BlockStateProvider {
                 ResourceLocation.fromNamespaceAndPath(Orchard.MOD_ID, ModelProvider.BLOCK_FOLDER + "/crate_bottom"),
                 blockTexture(block)
         ));
+    }
+
+    private ModelFile existingModel(Block block) {
+        return models().getExistingFile(BuiltInRegistries.BLOCK.getKey(block));
+    }
+
+    private ModelFile existingModel(ResourceLocation loc) {
+        return models().getExistingFile(loc);
     }
 }

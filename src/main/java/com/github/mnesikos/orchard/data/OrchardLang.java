@@ -55,6 +55,7 @@ public class OrchardLang extends LanguageProvider {
         add(OrchardBlocks.ORANGE_CRATE.get(), "Orange Crate");
         add(OrchardItems.PASSION_FRUIT.get(), "Passion Fruit");
         add(OrchardBlocks.PASSION_FRUIT_SAPLING.get(), "Passion Fruit Sapling");
+        add(OrchardBlocks.PASSION_FRUIT_STALK.get(), "Passion Fruit Stalk");
         add(OrchardBlocks.PASSION_FRUIT_BUD.get(), "Passion Fruit Bud");
         add(OrchardBlocks.PASSION_FRUIT_CRATE.get(), "Passion Fruit Crate");
         add(OrchardItems.PAWPAW.get(), "Pawpaw");

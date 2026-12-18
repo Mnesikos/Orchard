@@ -112,7 +112,8 @@ public class OrchardTags {
             );
             tag(BlockTags.LOGS).add(
                     OrchardBlocks.CINNAMON_LOG.get(),
-                    OrchardBlocks.STRIPPED_CINNAMON_LOG.get()
+                    OrchardBlocks.STRIPPED_CINNAMON_LOG.get(),
+                    OrchardBlocks.PASSION_FRUIT_STALK.get()
             );
             tag(BlockTags.MINEABLE_WITH_AXE).add(
                     OrchardBlocks.BANANA_CRATE.get(),
