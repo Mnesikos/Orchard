@@ -23,7 +23,7 @@ import org.jetbrains.annotations.Nullable;
 
 import java.util.function.Supplier;
 
-public class DragonFruitBlock extends FruitBlock {
+public class HorizontalFruitBlock extends FruitBlock {
     public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;
     protected static final VoxelShape[] NORTH_AABB = new VoxelShape[]{
             Block.box(6.0D, 6.0D, 0.0D, 10.0D, 10.0D, 4.0D), Block.box(5.0D, 5.0D, 0.0D, 11.0D, 11.0D, 6.0D), Block.box(4.0D, 4.0D, 0.0D, 12.0D, 12.0D, 8.0D), Block.box(3.0D, 3.0D, 0.0D, 13.0D, 13.0D, 10.0D)
@@ -38,7 +38,7 @@ public class DragonFruitBlock extends FruitBlock {
             Block.box(0.0D, 6.0D, 6.0D, 4.0D, 10.0D, 10.0D), Block.box(0.0D, 5.0D, 5.0D, 6.0D, 11.0D, 11.0D), Block.box(0.0D, 4.0D, 4.0D, 8.0D, 12.0D, 12.0D), Block.box(0.0D, 3.0D, 3.0D, 10.0D, 13.0D, 13.0D)
     };
 
-    public DragonFruitBlock(Supplier<? extends Item> fruitItem, Properties properties) {
+    public HorizontalFruitBlock(Supplier<? extends Item> fruitItem, Properties properties) {
         super(fruitItem, properties);
         this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(getAgeProperty(), 0));
     }

@@ -1,7 +1,7 @@
 package com.github.mnesikos.orchard.data;
 
 import com.github.mnesikos.orchard.Orchard;
-import com.github.mnesikos.orchard.block.DragonFruitBlock;
+import com.github.mnesikos.orchard.block.HorizontalFruitBlock;
 import com.github.mnesikos.orchard.block.FruitBlock;
 import com.github.mnesikos.orchard.block.OrchardBlocks;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -11,7 +11,6 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.neoforged.neoforge.client.model.generators.BlockStateProvider;
 import net.neoforged.neoforge.client.model.generators.ConfiguredModel;
 import net.neoforged.neoforge.client.model.generators.ModelFile;
@@ -111,7 +110,7 @@ public class OrchardBlockStates extends BlockStateProvider {
         getVariantBuilder(block)
                 .forAllStates(state -> ConfiguredModel.builder()
                         .modelFile(modelFunc.apply(state))
-                        .rotationY(((int) state.getValue(DragonFruitBlock.FACING).toYRot() + 180) % 360)
+                        .rotationY(((int) state.getValue(HorizontalFruitBlock.FACING).toYRot() + 180) % 360)
                         .build()
                 );
     }

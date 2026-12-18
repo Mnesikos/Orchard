@@ -70,6 +70,16 @@ public class OrchardFeatures {
                 .ignoreVines();
     }
 
+    //     Average cactus, no leaves
+    private static TreeConfiguration.TreeConfigurationBuilder createDragonFruit() {
+        return new TreeConfiguration.TreeConfigurationBuilder(BlockStateProvider.simple(OrchardBlocks.DRAGON_FRUIT_CACTUS.get()),
+                new StraightTrunkPlacer(3, 2, 0),
+                BlockStateProvider.simple(Blocks.MANGROVE_LEAVES),
+                new AcaciaFoliagePlacer(ConstantInt.of(0), ConstantInt.of(0)),
+                new TwoLayersFeatureSize(1, 0, 1, OptionalInt.empty()))
+                .ignoreVines().decorators(List.of(new FruitDecorator(BlockStateProvider.simple(OrchardBlocks.DRAGON_FRUIT_BUD.get()), UniformInt.of(4, 6), true)));
+    }
+
     //     Short jungle log, small round oak leaves
     private static TreeConfiguration.TreeConfigurationBuilder createHazelnut() {
         return createFruitTree(
@@ -184,7 +194,7 @@ public class OrchardFeatures {
 //        register(context, BANANA, Feature.TREE, createBanana().build());
         register(context, CHERRY, Feature.TREE, createCherry().build());
         register(context, CINNAMON, Feature.TREE, createCinnamon().build());
-//        register(context, DRAGON_FRUIT, Feature.TREE, createDragonFruit().build());
+        register(context, DRAGON_FRUIT, Feature.TREE, createDragonFruit().build());
         register(context, HAZELNUT, Feature.TREE, createHazelnut().build());
         register(context, LEMON, Feature.TREE, createLemon().build());
         register(context, LYCHEE, Feature.TREE, createLychee().build());

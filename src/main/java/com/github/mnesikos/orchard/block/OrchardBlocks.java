@@ -42,7 +42,7 @@ public class OrchardBlocks {
     public static final DeferredBlock<FruitBlock> CHERRY_BUD = registerFruitNode("cherry_bud", OrchardItems.CHERRY);
     public static final DeferredBlock<RotatedPillarBlock> CINNAMON_LOG = registerWithItem("cinnamon_log", () -> new CinnamonBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).instrument(NoteBlockInstrument.BASS).strength(2.0F).sound(SoundType.WOOD).ignitedByLava()));
     public static final DeferredBlock<RotatedPillarBlock> STRIPPED_CINNAMON_LOG = registerWithItem("stripped_cinnamon_log", () -> new StrippedCinnamonBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).randomTicks().instrument(NoteBlockInstrument.BASS).strength(2.0F).sound(SoundType.WOOD).ignitedByLava()));
-    public static final DeferredBlock<DragonFruitBlock> DRAGON_FRUIT_BUD = registerDragonFruitNode("dragon_fruit_bud", OrchardItems.DRAGON_FRUIT);
+    public static final DeferredBlock<HorizontalFruitBlock> DRAGON_FRUIT_BUD = registerHorizontalFruitNode("dragon_fruit_bud", OrchardItems.DRAGON_FRUIT);
     public static final DeferredBlock<FruitBlock> HAZELNUT_BUD = registerFruitNode("hazelnut_bud", OrchardItems.HAZELNUT);
     public static final DeferredBlock<FruitBlock> LEMON_BUD = registerFruitNode("lemon_bud", OrchardItems.LEMON);
     public static final DeferredBlock<FruitBlock> LYCHEE_BUD = registerFruitNode("lychee_bud", OrchardItems.LYCHEE);
@@ -86,8 +86,8 @@ public class OrchardBlocks {
         return registryObject;
     }
 
-    private static DeferredBlock<DragonFruitBlock> registerDragonFruitNode(String name, Supplier<? extends Item> fruit) {
-        DeferredBlock<DragonFruitBlock> registryObject = REGISTRAR.register(name, () -> new DragonFruitBlock(fruit, BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).noCollission().randomTicks().instabreak().sound(SoundType.CROP).pushReaction(PushReaction.DESTROY)));
+    private static DeferredBlock<HorizontalFruitBlock> registerHorizontalFruitNode(String name, Supplier<? extends Item> fruit) {
+        DeferredBlock<HorizontalFruitBlock> registryObject = REGISTRAR.register(name, () -> new HorizontalFruitBlock(fruit, BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).noCollission().randomTicks().instabreak().sound(SoundType.CROP).pushReaction(PushReaction.DESTROY)));
         OrchardItems.REGISTRAR_NO_TAB.register(name, () -> new BlockItem(registryObject.get(), new Item.Properties()));
         return registryObject;
     }
