@@ -1,0 +1,178 @@
+{
+  "values": {
+    "orchard:banana": {
+      "chance": 0.65
+    },
+    "orchard:banana_bud": {
+      "chance": 0.3
+    },
+    "orchard:banana_crate": {
+      "chance": 0.85
+    },
+    "orchard:banana_sapling": {
+      "chance": 0.3
+    },
+    "orchard:cherry": {
+      "chance": 0.65
+    },
+    "orchard:cherry_bud": {
+      "chance": 0.3
+    },
+    "orchard:cherry_crate": {
+      "chance": 0.85
+    },
+    "orchard:cherry_sapling": {
+      "chance": 0.3
+    },
+    "orchard:cinnamon": {
+      "chance": 0.65
+    },
+    "orchard:cinnamon_crate": {
+      "chance": 0.85
+    },
+    "orchard:cinnamon_sapling": {
+      "chance": 0.3
+    },
+    "orchard:dragon_fruit": {
+      "chance": 0.65
+    },
+    "orchard:dragon_fruit_bud": {
+      "chance": 0.3
+    },
+    "orchard:dragon_fruit_crate": {
+      "chance": 0.85
+    },
+    "orchard:dragon_fruit_sapling": {
+      "chance": 0.3
+    },
+    "orchard:hazelnut": {
+      "chance": 0.65
+    },
+    "orchard:hazelnut_bud": {
+      "chance": 0.3
+    },
+    "orchard:hazelnut_crate": {
+      "chance": 0.85
+    },
+    "orchard:hazelnut_sapling": {
+      "chance": 0.3
+    },
+    "orchard:lemon": {
+      "chance": 0.65
+    },
+    "orchard:lemon_bud": {
+      "chance": 0.3
+    },
+    "orchard:lemon_crate": {
+      "chance": 0.85
+    },
+    "orchard:lemon_sapling": {
+      "chance": 0.3
+    },
+    "orchard:lychee": {
+      "chance": 0.65
+    },
+    "orchard:lychee_bud": {
+      "chance": 0.3
+    },
+    "orchard:lychee_crate": {
+      "chance": 0.85
+    },
+    "orchard:lychee_sapling": {
+      "chance": 0.3
+    },
+    "orchard:mango": {
+      "chance": 0.65
+    },
+    "orchard:mango_bud": {
+      "chance": 0.3
+    },
+    "orchard:mango_crate": {
+      "chance": 0.85
+    },
+    "orchard:mango_sapling": {
+      "chance": 0.3
+    },
+    "orchard:orange": {
+      "chance": 0.65
+    },
+    "orchard:orange_bud": {
+      "chance": 0.3
+    },
+    "orchard:orange_crate": {
+      "chance": 0.85
+    },
+    "orchard:orange_sapling": {
+      "chance": 0.3
+    },
+    "orchard:passion_fruit": {
+      "chance": 0.65
+    },
+    "orchard:passion_fruit_bud": {
+      "chance": 0.3
+    },
+    "orchard:passion_fruit_crate": {
+      "chance": 0.85
+    },
+    "orchard:passion_fruit_sapling": {
+      "chance": 0.3
+    },
+    "orchard:pawpaw": {
+      "chance": 0.65
+    },
+    "orchard:pawpaw_bud": {
+      "chance": 0.3
+    },
+    "orchard:pawpaw_crate": {
+      "chance": 0.85
+    },
+    "orchard:pawpaw_sapling": {
+      "chance": 0.3
+    },
+    "orchard:peach": {
+      "chance": 0.65
+    },
+    "orchard:peach_bud": {
+      "chance": 0.3
+    },
+    "orchard:peach_crate": {
+      "chance": 0.85
+    },
+    "orchard:peach_sapling": {
+      "chance": 0.3
+    },
+    "orchard:plum": {
+      "chance": 0.65
+    },
+    "orchard:plum_bud": {
+      "chance": 0.3
+    },
+    "orchard:plum_crate": {
+      "chance": 0.85
+    },
+    "orchard:plum_sapling": {
+      "chance": 0.3
+    },
+    "orchard:red_apple_bud": {
+      "chance": 0.3
+    },
+    "orchard:red_apple_crate": {
+      "chance": 0.85
+    },
+    "orchard:red_apple_sapling": {
+      "chance": 0.3
+    },
+    "orchard:starfruit": {
+      "chance": 0.65
+    },
+    "orchard:starfruit_bud": {
+      "chance": 0.3
+    },
+    "orchard:starfruit_crate": {
+      "chance": 0.85
+    },
+    "orchard:starfruit_sapling": {
+      "chance": 0.3
+    }
+  }
+}
