@@ -126,7 +126,7 @@ public class OrchardFeatures {
                 OrchardBlocks.PASSION_FRUIT_STALK.get(), Blocks.MANGROVE_LEAVES, OrchardBlocks.PASSION_FRUIT_BUD.get(),
                 new StraightTrunkPlacer(2, 1, 1),
                 new AcaciaFoliagePlacer(ConstantInt.of(2), ConstantInt.of(1)),
-                1, 0, 1, OptionalInt.empty()
+                1, 0, 2, OptionalInt.empty()
         );
     }
 
