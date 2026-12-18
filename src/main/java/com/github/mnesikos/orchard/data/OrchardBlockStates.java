@@ -1,14 +1,17 @@
 package com.github.mnesikos.orchard.data;
 
 import com.github.mnesikos.orchard.Orchard;
+import com.github.mnesikos.orchard.block.DragonFruitBlock;
 import com.github.mnesikos.orchard.block.FruitBlock;
 import com.github.mnesikos.orchard.block.OrchardBlocks;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.neoforged.neoforge.client.model.generators.BlockStateProvider;
 import net.neoforged.neoforge.client.model.generators.ConfiguredModel;
 import net.neoforged.neoforge.client.model.generators.ModelFile;
@@ -40,6 +43,7 @@ public class OrchardBlockStates extends BlockStateProvider {
         fruitBlock(OrchardBlocks.RED_APPLE_BUD.get());
         fruitBlock(OrchardBlocks.STARFRUIT_BUD.get());
 
+        simpleBlockWithItem(OrchardBlocks.DRAGON_FRUIT_CACTUS.get(), existingModel(Blocks.CACTUS));
         simpleBlockWithItem(OrchardBlocks.PASSION_FRUIT_STALK.get(), existingModel(OrchardBlocks.PASSION_FRUIT_STALK.get()));
 
         saplingBlock(OrchardBlocks.BANANA_SAPLING.get());
@@ -106,10 +110,8 @@ public class OrchardBlockStates extends BlockStateProvider {
         );
         getVariantBuilder(block)
                 .forAllStates(state -> ConfiguredModel.builder()
-                        .modelFile(modelFunc.apply(state)).rotationX(180)
-                        .nextModel().modelFile(modelFunc.apply(state)).rotationY(90).rotationX(180)
-                        .nextModel().modelFile(modelFunc.apply(state)).rotationY(180).rotationX(180)
-                        .nextModel().modelFile(modelFunc.apply(state)).rotationY(270).rotationX(180)
+                        .modelFile(modelFunc.apply(state))
+                        .rotationY(((int) state.getValue(DragonFruitBlock.FACING).toYRot() + 180) % 360)
                         .build()
                 );
     }

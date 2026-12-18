@@ -39,6 +39,9 @@
     "orchard:dragon_fruit_bud": {
       "chance": 0.3
     },
+    "orchard:dragon_fruit_cactus": {
+      "chance": 0.5
+    },
     "orchard:dragon_fruit_crate": {
       "chance": 0.85
     },

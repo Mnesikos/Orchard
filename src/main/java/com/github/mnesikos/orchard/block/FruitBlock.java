@@ -101,7 +101,7 @@ public class FruitBlock extends CropBlock {
             int i = getAge(state);
             if (i < getMaxAge()) {
                 if (CommonHooks.canCropGrow(level, pos, state, chance)) {
-                    BlockState growthState = getStateForAge(i + 1);
+                    BlockState growthState = state.setValue(getAgeProperty(), i + 1);
                     level.setBlock(pos, growthState, 2);
                     CommonHooks.fireCropGrowPost(level, pos, state);
                     level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(growthState));

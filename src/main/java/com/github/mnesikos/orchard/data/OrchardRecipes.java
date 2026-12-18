@@ -5,11 +5,9 @@ import com.github.mnesikos.orchard.block.OrchardBlocks;
 import com.github.mnesikos.orchard.item.OrchardItems;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
-import net.minecraft.data.recipes.RecipeCategory;
-import net.minecraft.data.recipes.RecipeOutput;
-import net.minecraft.data.recipes.RecipeProvider;
-import net.minecraft.data.recipes.ShapelessRecipeBuilder;
+import net.minecraft.data.recipes.*;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.ItemLike;
 
 import java.util.concurrent.CompletableFuture;
@@ -56,6 +54,9 @@ public class OrchardRecipes extends RecipeProvider {
         sticksFromBlock(consumer, OrchardBlocks.CINNAMON_LOG.get());
         sticksFromBlock(consumer, OrchardBlocks.STRIPPED_CINNAMON_LOG.get());
         sticksFromBlock(consumer, OrchardBlocks.PASSION_FRUIT_STALK.get());
+
+        ItemLike dragonFruitCactus = OrchardBlocks.DRAGON_FRUIT_CACTUS.get();
+        SimpleCookingRecipeBuilder.smelting(Ingredient.of(dragonFruitCactus), RecipeCategory.MISC, Items.GREEN_DYE, 1.0F, 200).unlockedBy(getHasName(dragonFruitCactus), has(dragonFruitCactus)).save(consumer, getSimpleModdedRecipeName(Items.GREEN_DYE));
     }
 
     protected static void crateRecipes(RecipeOutput consumer, ItemLike unpacked, ItemLike packed) {

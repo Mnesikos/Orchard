@@ -42,7 +42,7 @@ public class OrchardBlocks {
     public static final DeferredBlock<FruitBlock> CHERRY_BUD = registerFruitNode("cherry_bud", OrchardItems.CHERRY);
     public static final DeferredBlock<RotatedPillarBlock> CINNAMON_LOG = registerWithItem("cinnamon_log", () -> new CinnamonBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).instrument(NoteBlockInstrument.BASS).strength(2.0F).sound(SoundType.WOOD).ignitedByLava()));
     public static final DeferredBlock<RotatedPillarBlock> STRIPPED_CINNAMON_LOG = registerWithItem("stripped_cinnamon_log", () -> new StrippedCinnamonBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).randomTicks().instrument(NoteBlockInstrument.BASS).strength(2.0F).sound(SoundType.WOOD).ignitedByLava()));
-    public static final DeferredBlock<FruitBlock> DRAGON_FRUIT_BUD = registerFruitNode("dragon_fruit_bud", OrchardItems.DRAGON_FRUIT);
+    public static final DeferredBlock<DragonFruitBlock> DRAGON_FRUIT_BUD = registerDragonFruitNode("dragon_fruit_bud", OrchardItems.DRAGON_FRUIT);
     public static final DeferredBlock<FruitBlock> HAZELNUT_BUD = registerFruitNode("hazelnut_bud", OrchardItems.HAZELNUT);
     public static final DeferredBlock<FruitBlock> LEMON_BUD = registerFruitNode("lemon_bud", OrchardItems.LEMON);
     public static final DeferredBlock<FruitBlock> LYCHEE_BUD = registerFruitNode("lychee_bud", OrchardItems.LYCHEE);
@@ -55,6 +55,7 @@ public class OrchardBlocks {
     public static final DeferredBlock<FruitBlock> RED_APPLE_BUD = registerFruitNode("red_apple_bud", () -> Items.APPLE);
     public static final DeferredBlock<FruitBlock> STARFRUIT_BUD = registerFruitNode("starfruit_bud", OrchardItems.STARFRUIT);
 
+    public static final DeferredBlock<Block> DRAGON_FRUIT_CACTUS = registerWithItem("dragon_fruit_cactus", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(0.4F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)));
     public static final DeferredBlock<Block> PASSION_FRUIT_STALK = registerWithItem("passion_fruit_stalk", () -> new PassionFruitStalkBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).forceSolidOn().instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).sound(SoundType.WOOD)));
 
     public static final DeferredBlock<Block> BANANA_CRATE = registerWithItem("banana_crate", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BANJO).strength(0.6F).sound(SoundType.WOOD)));
@@ -81,6 +82,12 @@ public class OrchardBlocks {
 
     private static DeferredBlock<FruitBlock> registerFruitNode(String name, Supplier<? extends Item> fruit) {
         DeferredBlock<FruitBlock> registryObject = REGISTRAR.register(name, () -> new FruitBlock(fruit, BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).noCollission().randomTicks().instabreak().sound(SoundType.CROP).offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY)));
+        OrchardItems.REGISTRAR_NO_TAB.register(name, () -> new BlockItem(registryObject.get(), new Item.Properties()));
+        return registryObject;
+    }
+
+    private static DeferredBlock<DragonFruitBlock> registerDragonFruitNode(String name, Supplier<? extends Item> fruit) {
+        DeferredBlock<DragonFruitBlock> registryObject = REGISTRAR.register(name, () -> new DragonFruitBlock(fruit, BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).noCollission().randomTicks().instabreak().sound(SoundType.CROP).pushReaction(PushReaction.DESTROY)));
         OrchardItems.REGISTRAR_NO_TAB.register(name, () -> new BlockItem(registryObject.get(), new Item.Properties()));
         return registryObject;
     }

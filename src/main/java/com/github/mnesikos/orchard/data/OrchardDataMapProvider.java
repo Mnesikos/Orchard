@@ -52,6 +52,8 @@ public class OrchardDataMapProvider extends DataMapProvider {
                 .add(OrchardBlocks.RED_APPLE_BUD.getId(), new Compostable(0.3F), false)
                 .add(OrchardBlocks.STARFRUIT_BUD.getId(), new Compostable(0.3F), false)
 
+                .add(OrchardBlocks.DRAGON_FRUIT_CACTUS.getId(), new Compostable(0.5F), false)
+
                 .add(OrchardItems.BANANA.getId(), new Compostable(0.65F), false)
                 .add(OrchardItems.CHERRY.getId(), new Compostable(0.65F), false)
                 .add(OrchardItems.CINNAMON.getId(), new Compostable(0.65F), false)
