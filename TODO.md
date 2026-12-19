@@ -50,10 +50,10 @@
 - [ ] **Banana**, summer
   - tree-like, palm tree shaped?
   - *uncommonly in beaches, excluding cold*
-- [ ] **Dragonfruit**, winter
+- [x] **Dragonfruit**, winter
   - cactus, tree-like, small weepy mangrove tree shaped?
   - *rarely in snowy forests*
-- [ ] **Passionfruit**, spring
+- [x] **Passionfruit**, spring
   - vine type crop perhaps instead of trees...
   - *rarely in jungles*
 ## Future mechanics
