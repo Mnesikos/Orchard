@@ -27,5 +27,13 @@ public class OrchardItemModels extends ItemModelProvider {
         basicItem(OrchardItems.PEACH.get());
         basicItem(OrchardItems.PLUM.get());
         basicItem(OrchardItems.STARFRUIT.get());
+
+        basicItem(OrchardItems.ENERGY_DRINK.get());
+        basicItem(OrchardItems.WHITE_ENERGY_DRINK.get());
+        basicItem(OrchardItems.PINK_ENERGY_DRINK.get());
+        basicItem(OrchardItems.MANA_ENERGY_DRINK.get());
+        basicItem(OrchardItems.HAZELNUT_ELLA.get());
+        basicItem(OrchardItems.CHOCOLATE_DONUT.get());
+        basicItem(OrchardItems.LEMON_BEIGNETS.get());
     }
 }

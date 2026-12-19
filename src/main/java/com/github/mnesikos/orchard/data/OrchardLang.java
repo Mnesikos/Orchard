@@ -79,5 +79,13 @@ public class OrchardLang extends LanguageProvider {
         add(OrchardBlocks.STARFRUIT_SAPLING.get(), "Starfruit Sapling");
         add(OrchardBlocks.STARFRUIT_BUD.get(), "Starfruit Bud");
         add(OrchardBlocks.STARFRUIT_CRATE.get(), "Starfruit Crate");
+
+        add(OrchardItems.ENERGY_DRINK.get(), "Energy Drink");
+        add(OrchardItems.WHITE_ENERGY_DRINK.get(), "White Energy Drink");
+        add(OrchardItems.PINK_ENERGY_DRINK.get(), "Pink Energy Drink");
+        add(OrchardItems.MANA_ENERGY_DRINK.get(), "Mana Energy Drink");
+        add(OrchardItems.HAZELNUT_ELLA.get(), "Hazelnut Ella");
+        add(OrchardItems.CHOCOLATE_DONUT.get(), "Chocolate Donut");
+        add(OrchardItems.LEMON_BEIGNETS.get(), "Lemon Beignets");
     }
 }

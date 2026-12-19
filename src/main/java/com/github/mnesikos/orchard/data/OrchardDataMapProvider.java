@@ -84,6 +84,8 @@ public class OrchardDataMapProvider extends DataMapProvider {
                 .add(OrchardBlocks.PLUM_CRATE.getId(), new Compostable(0.85F), false)
                 .add(OrchardBlocks.RED_APPLE_CRATE.getId(), new Compostable(0.85F), false)
                 .add(OrchardBlocks.STARFRUIT_CRATE.getId(), new Compostable(0.85F), false)
+                .add(OrchardItems.CHOCOLATE_DONUT.getId(), new Compostable(0.85F), false)
+                .add(OrchardItems.LEMON_BEIGNETS.getId(), new Compostable(0.85F), false)
         ;
     }
 }
